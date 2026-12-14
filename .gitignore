@@ -1,0 +1,28 @@
+# Sistem Operasi & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+
+# Log & Environment
+*.log
+.env
+.env.local
+
+# Build & Temporary
+dist/
+build/
+*.tmp
