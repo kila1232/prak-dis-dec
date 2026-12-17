@@ -23,7 +23,7 @@ Keterangan status: `Belum dikerjakan` | `Dalam proses` | `Selesai`
 | 05 | Fault Tolerance | [Folder 05](./05/) | Selesai |
 | 06 | Distributed File System | [Folder 06](./06/) | Selesai |
 | 07 | Cloud Computing dan *Containerized Application* | [Folder 07](./07/) | Dalam proses |
-| 08 | <!-- TODO: Judul/Topik Pertemuan 08 --> | [Folder 08](./08/) | Belum dikerjakan |
+| 08 | Arsitektur Microservices untuk Sistem Terdistribusi | [Folder 08](./08/) | Dalam proses |
 | 09 | <!-- TODO: Judul/Topik Pertemuan 09 --> | [Folder 09](./09/) | Belum dikerjakan |
 | 10 | <!-- TODO: Judul/Topik Pertemuan 10 --> | [Folder 10](./10/) | Belum dikerjakan |
 | 11 | <!-- TODO: Judul/Topik Pertemuan 11 --> | [Folder 11](./11/) | Belum dikerjakan |
