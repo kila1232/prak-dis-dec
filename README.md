@@ -54,8 +54,6 @@ Setiap folder pertemuan (`01`–`14`) memiliki:
 - `dokumentasi/` — tempat menyimpan tangkapan layar (*screenshot*) hasil praktikum.
 - Tambahkan `README.md` setelah praktikum dikerjakan untuk menulis laporan.
 
-> **Catatan struktur bawaan:** Pada pertemuan `03`–`05` dan `07`, direktori yang sudah ada sebelumnya (`03/kode`, `04/kode`, `05/kode`, `07/flask-app`, dan `07/screenshots`) tetap dipertahankan tanpa diubah atau dipindahkan.
-
 ## Aturan Penamaan dan Pengisian
 
 - Setelah mengerjakan praktikum, buat `README.md` di folder pertemuan terkait dan tulis laporan langsung di sana (bukan dalam bentuk PDF).
