@@ -15,18 +15,18 @@ Keterangan status: `Belum dikerjakan` | `Dalam proses` | `Selesai`
 
 | Pertemuan | Judul / Topik | Tautan | Status |
 | :---: | --- | --- | --- |
-| 01 | Pengenalan Sistem Terdistribusi dan Terdesentralisasi - Git dan GitHub | [Folder 01](./01/) | Selesai |
-| 02 | Komunikasi Antar Proses pada Sistem Terdistribusi | [Folder 02](./02/) | Selesai |
-| 03 | Sinkronisasi pada Sistem Terdistribusi | [Folder 03](./03/) | Selesai |
-| 04 | Konsistensi dan Replikasi pada Sistem Terdistribusi | [Folder 04](./04/) | Selesai |
+| 01 | Pengenalan Sistem Terdistribusi dan Terdesentralisasi | [Folder 01](./01/) | Selesai |
+| 02 | Proses dan Komunikasi Antar Proses | [Folder 02](./02/) | Selesai |
+| 03 | Sinkronisasi dan Koordinasi (Vector Clock & Multithreading) | [Folder 03](./03/) | Selesai |
+| 04 | Konsistensi dan Replikasi | [Folder 04](./04/) | Selesai |
 | 05 | Fault Tolerance | [Folder 05](./05/) | Selesai |
-| 06 | Distributed File System - HDFS | [Folder 06](./06/) | Selesai |
-| 07 | Cloud Computing | [Folder 07](./07/) | Dalam proses |
+| 06 | Distributed File System | [Folder 06](./06/) | Selesai |
+| 07 | Cloud Computing dan *Containerized Application* | [Folder 07](./07/) | Dalam proses |
 | 08 | Arsitektur Microservices untuk Sistem Terdistribusi | [Folder 08](./08/) | Dalam proses |
-| 09 | Arsitektur Microservices untuk Sistem Terdistribusi: GraphQL dan gRPC | [Folder 09](./09/) | Belum dikerjakan |
+| 09 | <!-- TODO: Judul/Topik Pertemuan 09 --> | [Folder 09](./09/) | Belum dikerjakan |
 | 10 | Data Terdistribusi (YugabyteDB) | [Folder 10](./10/) | Selesai |
-| 11 | Sistem Terdesentralisasi, Blockchain dan Web 3.0 | [Folder 11](./11/) | Belum dikerjakan |
-| 12 | Teknologi P2P (Peer-to-Peer) | [Folder 12](./12/) | Belum dikerjakan |
+| 11 | <!-- TODO: Judul/Topik Pertemuan 11 --> | [Folder 11](./11/) | Belum dikerjakan |
+| 12 | <!-- TODO: Judul/Topik Pertemuan 12 --> | [Folder 12](./12/) | Belum dikerjakan |
 | 13 | <!-- TODO: Judul/Topik Pertemuan 13 --> | [Folder 13](./13/) | Belum dikerjakan |
 | 14 | <!-- TODO: Judul/Topik Pertemuan 14 --> | [Folder 14](./14/) | Belum dikerjakan |
 
