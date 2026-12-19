@@ -14,7 +14,7 @@ Repository ini berisi dokumentasi, laporan, source code, dan materi pembelajaran
 Keterangan status: ✅ `Selesai` | ❌ `Belum dikerjakan`
 
 | Pertemuan | Judul / Topik | Tautan | Status |
-| :---: | :---: | :---: | :---: |
+| :---: | --- | :---: | :---: |
 | 01 | Pengenalan Sistem Terdistribusi dan Terdesentralisasi | [Folder 01](./01/) | ✅ |
 | 02 | Proses dan Komunikasi Antar Proses | [Folder 02](./02/) | ✅ |
 | 03 | Sinkronisasi dan Koordinasi (Vector Clock & Multithreading) | [Folder 03](./03/) | ✅ |
