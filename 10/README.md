@@ -42,7 +42,7 @@ Berkas diunduh dari situs resmi menggunakan `wget`. Ukuran berkas sekitar **457 
 wget https://software.yugabyte.com/releases/2025.2.3.0/yugabyte-2025.2.3.0-b149-linux-x86_64.tar.gz
 ```
 
-![Gambar 1. Unduhan YugabyteDB selesai](images/image1.png)
+![Gambar 1. Unduhan YugabyteDB selesai](dokumentasi/images/image1.png)
 
 ---
 
@@ -56,7 +56,7 @@ tar -xvf yugabyte-2025.2.3.0-b149-linux-x86_64.tar.gz
 
 Terbentuk direktori `yugabyte-2025.2.3.0` berisi folder `bin`, `lib`, `postgres`, `tools`, dll.
 
-![Gambar 2. Proses ekstraksi berkas YugabyteDB](images/image2.png)
+![Gambar 2. Proses ekstraksi berkas YugabyteDB](dokumentasi/images/image2.png)
 
 ### 1.2 Memindahkan ke Subdirektori
 
@@ -66,7 +66,7 @@ mv yugabyte-2025.2.3.0 ~/software/dbms/
 ls -la ~/software/dbms/yugabyte-2025.2.3.0/
 ```
 
-![Gambar 3. Isi direktori yugabyte-2025.2.3.0 setelah dipindahkan](images/image3.png)
+![Gambar 3. Isi direktori yugabyte-2025.2.3.0 setelah dipindahkan](dokumentasi/images/image3.png)
 
 ### 1.3 Membuat Symlink
 
@@ -78,7 +78,7 @@ ln -s yugabyte-2025.2.3.0 yugabytedb
 ls -la yugabyte*
 ```
 
-![Gambar 4. Symlink yugabytedb mengarah ke yugabyte-2025.2.3.0](images/image4.png)
+![Gambar 4. Symlink yugabytedb mengarah ke yugabyte-2025.2.3.0](dokumentasi/images/image4.png)
 
 ### 1.4 Menjalankan post_install.sh
 
@@ -89,7 +89,7 @@ cd ~/software/dbms/yugabytedb/bin
 ./post_install.sh
 ```
 
-![Gambar 5. Hasil post_install.sh dengan status INSTALL PASSED](images/image5.png)
+![Gambar 5. Hasil post_install.sh dengan status INSTALL PASSED](dokumentasi/images/image5.png)
 
 ### 1.5 Mengubah ulimit
 
@@ -117,7 +117,7 @@ ulimit -n 1048576
 ulimit -n
 ```
 
-![Gambar 6. Isi limits.conf dan nilai ulimit -n setelah dinaikkan](images/image6.png)
+![Gambar 6. Isi limits.conf dan nilai ulimit -n setelah dinaikkan](dokumentasi/images/image6.png)
 
 ### 1.6 Membuat Berkas Environment Variable
 
@@ -132,7 +132,7 @@ source ~/env/bash/dbms/yugabytedb
 yugabyted --help
 ```
 
-![Gambar 7. Isi berkas env variable dan output yugabyted --help](images/image7.png)
+![Gambar 7. Isi berkas env variable dan output yugabyted --help](dokumentasi/images/image7.png)
 
 ---
 
@@ -149,7 +149,7 @@ yugabyted start --advertise_address=127.0.0.1 --base_dir=${HOME}/var/node1 \
 yugabyted status --base_dir=${HOME}/var/node1
 ```
 
-![Gambar 8. Node 1 berhasil dijalankan dan statusnya Running](images/image8.png)
+![Gambar 8. Node 1 berhasil dijalankan dan statusnya Running](dokumentasi/images/image8.png)
 
 ### 2.2 Node 2
 
@@ -162,7 +162,7 @@ yugabyted start --advertise_address=127.0.0.2 --base_dir=${HOME}/var/node2 \
 yugabyted status --base_dir=${HOME}/var/node2
 ```
 
-![Gambar 9. Node 2 bergabung ke klaster](images/image9.png)
+![Gambar 9. Node 2 bergabung ke klaster](dokumentasi/images/image9.png)
 
 ### 2.3 Node 3
 
@@ -175,7 +175,7 @@ yugabyted start --advertise_address=127.0.0.3 --base_dir=${HOME}/var/node3 \
 yugabyted status --base_dir=${HOME}/var/node3
 ```
 
-![Gambar 10. Node 3 bergabung dan Replication Factor menjadi 3](images/image10.png)
+![Gambar 10. Node 3 bergabung dan Replication Factor menjadi 3](dokumentasi/images/image10.png)
 
 ### 2.4 Mengatur Data Placement
 
@@ -183,15 +183,15 @@ yugabyted status --base_dir=${HOME}/var/node3
 yugabyted configure data_placement --base_dir=${HOME}/var/node1 --fault_tolerance=zone
 ```
 
-![Gambar 11. Konfigurasi data placement berhasil](images/image11.png)
+![Gambar 11. Konfigurasi data placement berhasil](dokumentasi/images/image11.png)
 
 ### 2.5 Web UI YugabyteDB
 
 Antarmuka web tersedia di `http://localhost:15433`.
 
-![Gambar 12. Halaman Overview YugabyteDB UI](images/image12.png)
+![Gambar 12. Halaman Overview YugabyteDB UI](dokumentasi/images/image12.png)
 
-![Gambar 13. Halaman Nodes pada YugabyteDB UI](images/image13.png)
+![Gambar 13. Halaman Nodes pada YugabyteDB UI](dokumentasi/images/image13.png)
 
 ---
 
@@ -214,7 +214,7 @@ SELECT * FROM user_range;
 
 Hasil `SELECT` tampil berurutan dari id 1 sampai 6.
 
-![Gambar 14. Hasil SELECT pada tabel user_range (berurutan)](images/image14.png)
+![Gambar 14. Hasil SELECT pada tabel user_range (berurutan)](dokumentasi/images/image14.png)
 
 ### 3.2 Membagi Tabel dengan SPLIT
 
@@ -236,7 +236,7 @@ SELECT * FROM yb_table_properties('users'::regclass);
 
 `user_range` memiliki **1 tablet**, `users` memiliki **4 tablet**.
 
-![Gambar 15. Jumlah tablet pada tabel user_range (1) dan users (4)](images/image15.png)
+![Gambar 15. Jumlah tablet pada tabel user_range (1) dan users (4)](dokumentasi/images/image15.png)
 
 ### 3.3 EXPLAIN pada Range Sharding
 
@@ -246,11 +246,11 @@ EXPLAIN (ANALYZE, DIST, COSTS OFF) SELECT * FROM user_range WHERE id=1;
 EXPLAIN (ANALYZE, DIST, COSTS OFF) SELECT * FROM user_range WHERE id > 2 AND id < 6;
 ```
 
-![Gambar 16. EXPLAIN SELECT * pada user_range (Rows Scanned: 6)](images/image16.png)
+![Gambar 16. EXPLAIN SELECT * pada user_range (Rows Scanned: 6)](dokumentasi/images/image16.png)
 
-![Gambar 17. EXPLAIN WHERE id=1 pada user_range (Rows Scanned: 1)](images/image17.png)
+![Gambar 17. EXPLAIN WHERE id=1 pada user_range (Rows Scanned: 1)](dokumentasi/images/image17.png)
 
-![Gambar 18. EXPLAIN WHERE id > 2 AND id < 6 pada user_range (Rows Scanned: 3)](images/image18.png)
+![Gambar 18. EXPLAIN WHERE id > 2 AND id < 6 pada user_range (Rows Scanned: 3)](dokumentasi/images/image18.png)
 
 **Simpulan range sharding:**
 - Query semua baris → membaca seluruh baris (6 baris)
@@ -261,7 +261,7 @@ EXPLAIN (ANALYZE, DIST, COSTS OFF) SELECT * FROM user_range WHERE id > 2 AND id 
 EXPLAIN (ANALYZE, DIST, COSTS OFF) SELECT * FROM users WHERE user_id=1;
 ```
 
-![Gambar 19. EXPLAIN WHERE user_id=1 pada tabel users yang di-split (Rows Scanned: 1)](images/image19.png)
+![Gambar 19. EXPLAIN WHERE user_id=1 pada tabel users yang di-split (Rows Scanned: 1)](dokumentasi/images/image19.png)
 
 ### 3.4 Hash Sharding
 
@@ -276,7 +276,7 @@ SELECT * FROM user_hash;
 
 Hasil `SELECT` tampil dalam **urutan acak** karena baris tersebar berdasarkan hash.
 
-![Gambar 20. Hasil SELECT pada tabel user_hash (urutan acak)](images/image20.png)
+![Gambar 20. Hasil SELECT pada tabel user_hash (urutan acak)](dokumentasi/images/image20.png)
 
 ### 3.5 EXPLAIN pada Hash Sharding
 
@@ -286,11 +286,11 @@ EXPLAIN (ANALYZE, DIST, COSTS OFF) SELECT * FROM user_hash WHERE id=1;
 EXPLAIN (ANALYZE, DIST, COSTS OFF) SELECT * FROM user_hash WHERE id>2 AND id<6;
 ```
 
-![Gambar 21. EXPLAIN SELECT * pada user_hash (Rows Scanned: 6)](images/image21.png)
+![Gambar 21. EXPLAIN SELECT * pada user_hash (Rows Scanned: 6)](dokumentasi/images/image21.png)
 
-![Gambar 22. EXPLAIN WHERE id=1 pada user_hash (Rows Scanned: 1)](images/image22.png)
+![Gambar 22. EXPLAIN WHERE id=1 pada user_hash (Rows Scanned: 1)](dokumentasi/images/image22.png)
 
-![Gambar 23. EXPLAIN WHERE id > 2 AND id < 6 pada user_hash (Rows Scanned: 6)](images/image23.png)
+![Gambar 23. EXPLAIN WHERE id > 2 AND id < 6 pada user_hash (Rows Scanned: 6)](dokumentasi/images/image23.png)
 
 **Simpulan hash sharding:**
 - Query semua baris → membaca seluruh baris (6 baris)
@@ -320,7 +320,7 @@ yugabyted stop --base_dir=${HOME}/var/node2
 yugabyted stop --base_dir=${HOME}/var/node1
 ```
 
-![Gambar 24. Ketiga node berhasil dihentikan](images/image24.png)
+![Gambar 24. Ketiga node berhasil dihentikan](dokumentasi/images/image24.png)
 
 ---
 
@@ -337,7 +337,7 @@ Sertifikasi diambil melalui [Yugabyte University](https://university.yugabyte.co
 - **Nama sertifikasi:** [isi nama sertifikasi]
 - **Tautan GitHub:** [isi tautan repositori atau profil GitHub]
 
-![Gambar 25. Sertifikat Yugabyte University](images/image25.png)
+![Gambar 25. Sertifikat Yugabyte University](dokumentasi/images/image25.png)
 
 ---
 
