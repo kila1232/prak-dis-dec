@@ -9,9 +9,9 @@ Repository ini berisi dokumentasi, laporan, source code, dan materi pembelajaran
 - **Program Studi:** Informatika
 - **Tahun Akademik:** <!-- TODO: Contoh: 2026/2027 -->
 
-## Daftar Pertemuan (01�14)
+## Daftar Pertemuan (01–14)
 
-Keterangan status: `Belum` | `Selesai` | `Selesai`
+Keterangan status: ✅ `Selesai` | ❌ `Belum dikerjakan`
 
 | Pertemuan | Judul / Topik | Tautan | Status |
 | :---: | :---: | :---: | :---: |
@@ -34,27 +34,27 @@ Keterangan status: `Belum` | `Selesai` | `Selesai`
 
 ```text
 prak-dis-dec/
-+-- README.md
-+-- .gitignore
-+-- 01/
-�   +-- praktikum/
-�   +-- dokumentasi/
-+-- 02/
-�   +-- praktikum/
-�   +-- dokumentasi/
+├── README.md
+├── .gitignore
+├── 01/
+│   ├── praktikum/
+│   └── dokumentasi/
+├── 02/
+│   ├── praktikum/
+│   └── dokumentasi/
 ...
-+-- 14/
-    +-- praktikum/
-    +-- dokumentasi/
+└── 14/
+    ├── praktikum/
+    └── dokumentasi/
 ```
 
-Setiap folder pertemuan (`01`�`14`) memiliki:
+Setiap folder pertemuan (`01`–`14`) memiliki:
 
-- `praktikum/` � tempat menyimpan source code dan file pendukung praktikum.
-- `dokumentasi/` � tempat menyimpan tangkapan layar (*screenshot*) hasil praktikum.
+- `praktikum/` — tempat menyimpan source code dan file pendukung praktikum.
+- `dokumentasi/` — tempat menyimpan tangkapan layar (*screenshot*) hasil praktikum.
 - Tambahkan `README.md` setelah praktikum dikerjakan untuk menulis laporan.
 
-> **Catatan struktur bawaan:** Pada pertemuan `03`�`05` dan `07`, direktori yang sudah ada sebelumnya (`03/kode`, `04/kode`, `05/kode`, `07/flask-app`, dan `07/screenshots`) tetap dipertahankan tanpa diubah atau dipindahkan.
+> **Catatan struktur bawaan:** Pada pertemuan `03`–`05` dan `07`, direktori yang sudah ada sebelumnya (`03/kode`, `04/kode`, `05/kode`, `07/flask-app`, dan `07/screenshots`) tetap dipertahankan tanpa diubah atau dipindahkan.
 
 ## Aturan Penamaan dan Pengisian
 
