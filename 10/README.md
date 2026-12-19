@@ -1,5 +1,4 @@
-# Laporan Praktikum 
-Modul 10: Data Terdistribusi (YugabyteDB)
+# Laporan Praktikum  Modul 10: Data Terdistribusi (YugabyteDB)
 
 > **Mata Kuliah:** Sistem Terdistribusi dan Terdesentralisasi  
 > **Program Studi:** Informatika — Universitas Teknologi Digital Indonesia  
