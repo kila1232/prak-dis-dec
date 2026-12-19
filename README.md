@@ -15,14 +15,14 @@ Keterangan status: ✅ `Selesai` | ❌ `Belum dikerjakan`
 
 | Pertemuan | Judul / Topik | Tautan | Status |
 | :---: | --- | :---: | :---: |
-| 01 | Pengenalan Sistem Terdistribusi dan Terdesentralisasi | [Folder 01](./01/) | ✅ |
-| 02 | Proses dan Komunikasi Antar Proses | [Folder 02](./02/) | ✅ |
-| 03 | Sinkronisasi dan Koordinasi (Vector Clock & Multithreading) | [Folder 03](./03/) | ✅ |
-| 04 | Konsistensi dan Replikasi | [Folder 04](./04/) | ✅ |
-| 05 | Fault Tolerance | [Folder 05](./05/) | ✅ |
-| 06 | Distributed File System | [Folder 06](./06/) | ✅ |
-| 07 | Cloud Computing dan *Containerized Application* | [Folder 07](./07/) | ✅ |
-| 08 | Arsitektur Microservices untuk Sistem Terdistribusi | [Folder 08](./08/) | ✅ |
+| 01 | Pengenalan Sistem Terdistribusi dan Terdesentralisasi | [Folder 01](./01/) | ❌ |
+| 02 | Proses dan Komunikasi Antar Proses | [Folder 02](./02/) | ❌ |
+| 03 | Sinkronisasi dan Koordinasi (Vector Clock & Multithreading) | [Folder 03](./03/) | ❌ |
+| 04 | Konsistensi dan Replikasi | [Folder 04](./04/) | ❌ |
+| 05 | Fault Tolerance | [Folder 05](./05/) | ❌ |
+| 06 | Distributed File System | [Folder 06](./06/) | ❌ |
+| 07 | Cloud Computing dan *Containerized Application* | [Folder 07](./07/) | ❌ |
+| 08 | Arsitektur Microservices untuk Sistem Terdistribusi | [Folder 08](./08/) | ❌ |
 | 09 | <!-- TODO: Judul/Topik Pertemuan 09 --> | [Folder 09](./09/) | ❌ |
 | 10 | Data Terdistribusi (YugabyteDB) | [Folder 10](./10/) | ✅ |
 | 11 | Sistem Terdesentralisasi, Blockchain, dan Web 3.0 | [Folder 11](./11/) | ✅ |
