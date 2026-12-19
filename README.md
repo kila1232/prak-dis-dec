@@ -15,18 +15,18 @@ Keterangan status: ✅ `Selesai` | ❌ `Belum dikerjakan`
 
 | Pertemuan | Judul / Topik | Tautan | Status |
 | :---: | --- | :---: | :---: |
-| 01 | 1.Pengenalan SIstem Terdistribusi dan Terdesentralisasi - GIt dan GitHub| [Folder 01](./01/) | ❌ |
-| 02 | Proses dan Komunikasi Antar Proses | [Folder 02](./02/) | ❌ |
-| 03 | Sinkronisasi dan Koordinasi (Vector Clock & Multithreading) | [Folder 03](./03/) | ❌ |
-| 04 | Konsistensi dan Replikasi | [Folder 04](./04/) | ❌ |
+| 01 | Pengenalan SIstem Terdistribusi dan Terdesentralisasi - GIt dan GitHub| [Folder 01](./01/) | ❌ |
+| 02 | Komunikasi Antar Proses pada Sistem Terdistribusi| [Folder 02](./02/) | ❌ |
+| 03 | Sinkronisasi pada Sistem Terdistribusi | [Folder 03](./03/) | ❌ |
+| 04 | Konsistensi dan Replikasi pada Sistem Terdistribusi | [Folder 04](./04/) | ❌ |
 | 05 | Fault Tolerance | [Folder 05](./05/) | ❌ |
-| 06 | Distributed File System | [Folder 06](./06/) | ❌ |
-| 07 | Cloud Computing dan *Containerized Application* | [Folder 07](./07/) | ❌ |
+| 06 | Distributed File System - HDFS | [Folder 06](./06/) | ❌ |
+| 07 | Cloud Computing | [Folder 07](./07/) | ❌ |
 | 08 | Arsitektur Microservices untuk Sistem Terdistribusi | [Folder 08](./08/) | ❌ |
-| 09 | <!-- TODO: Judul/Topik Pertemuan 09 --> | [Folder 09](./09/) | ❌ |
+| 09 | Arsitektur Microservices untuk Sistem Terdistribusi: GraphQL dan gRPC | [Folder 09](./09/) | ❌ |
 | 10 | Data Terdistribusi (YugabyteDB) | [Folder 10](./10/) | ✅ |
 | 11 | Sistem Terdesentralisasi, Blockchain, dan Web 3.0 | [Folder 11](./11/) | ✅ |
-| 12 | <!-- TODO: Judul/Topik Pertemuan 12 --> | [Folder 12](./12/) | ❌ |
+| 12 | Teknologi P2P (Peer-to-Peer) | [Folder 12](./12/) | ❌ |
 | 13 | <!-- TODO: Judul/Topik Pertemuan 13 --> | [Folder 13](./13/) | ❌ |
 | 14 | <!-- TODO: Judul/Topik Pertemuan 14 --> | [Folder 14](./14/) | ❌ |
 
