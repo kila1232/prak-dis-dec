@@ -15,8 +15,7 @@ Keterangan status: ✅ `Selesai` | ❌ `Belum dikerjakan`
 
 | Pertemuan | Judul / Topik | Tautan | Status |
 | :---: | --- | :---: | :---: |
-| 01 | 1.Pengenalan SIstem Terdistribusi dan Terdesentralisasi - GIt dan GitHub
- | [Folder 01](./01/) | ❌ |
+| 01 | 1.Pengenalan SIstem Terdistribusi dan Terdesentralisasi - GIt dan GitHub| [Folder 01](./01/) | ❌ |
 | 02 | Proses dan Komunikasi Antar Proses | [Folder 02](./02/) | ❌ |
 | 03 | Sinkronisasi dan Koordinasi (Vector Clock & Multithreading) | [Folder 03](./03/) | ❌ |
 | 04 | Konsistensi dan Replikasi | [Folder 04](./04/) | ❌ |
