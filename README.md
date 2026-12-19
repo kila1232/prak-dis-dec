@@ -4,9 +4,8 @@ Repository ini berisi dokumentasi, laporan, source code, dan materi pembelajaran
 
 ## Identitas Mahasiswa
 
-- **Nama:** <!-- TODO: Nama lengkap -->
-- **NIM:** <!-- TODO: NIM -->
-- **Kelas:** <!-- TODO: Kelas -->
+- **Nama:** Nasykhariyanda Pratama
+- **NIM:** 205410181
 - **Program Studi:** Informatika
 - **Tahun Akademik:** <!-- TODO: Contoh: 2026/2027 -->
 
@@ -25,7 +24,7 @@ Keterangan status: `Belum dikerjakan` | `Dalam proses` | `Selesai`
 | 07 | Cloud Computing dan *Containerized Application* | [Folder 07](./07/) | Dalam proses |
 | 08 | Arsitektur Microservices untuk Sistem Terdistribusi | [Folder 08](./08/) | Dalam proses |
 | 09 | <!-- TODO: Judul/Topik Pertemuan 09 --> | [Folder 09](./09/) | Belum dikerjakan |
-| 10 | <!-- TODO: Judul/Topik Pertemuan 10 --> | [Folder 10](./10/) | Belum dikerjakan |
+| 10 | Data Terdistribusi (YugabyteDB) | [Folder 10](./10/) | Selesai |
 | 11 | <!-- TODO: Judul/Topik Pertemuan 11 --> | [Folder 11](./11/) | Belum dikerjakan |
 | 12 | <!-- TODO: Judul/Topik Pertemuan 12 --> | [Folder 12](./12/) | Belum dikerjakan |
 | 13 | <!-- TODO: Judul/Topik Pertemuan 13 --> | [Folder 13](./13/) | Belum dikerjakan |
