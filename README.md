@@ -25,7 +25,7 @@ Keterangan status: ✅ `Selesai` | ❌ `Belum dikerjakan`
 | 08 | Arsitektur Microservices untuk Sistem Terdistribusi | [Folder 08](./08/) | ✅ |
 | 09 | <!-- TODO: Judul/Topik Pertemuan 09 --> | [Folder 09](./09/) | ❌ |
 | 10 | Data Terdistribusi (YugabyteDB) | [Folder 10](./10/) | ✅ |
-| 11 | <!-- TODO: Judul/Topik Pertemuan 11 --> | [Folder 11](./11/) | ❌ |
+| 11 | Sistem Terdesentralisasi, Blockchain, dan Web 3.0 | [Folder 11](./11/) | ✅ |
 | 12 | <!-- TODO: Judul/Topik Pertemuan 12 --> | [Folder 12](./12/) | ❌ |
 | 13 | <!-- TODO: Judul/Topik Pertemuan 13 --> | [Folder 13](./13/) | ❌ |
 | 14 | <!-- TODO: Judul/Topik Pertemuan 14 --> | [Folder 14](./14/) | ❌ |
