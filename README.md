@@ -6,8 +6,7 @@ Repository ini berisi dokumentasi, laporan, source code, dan materi pembelajaran
 
 - **Nama:** Nasykhariyanda Pratama
 - **NIM:** 205410181
-- **Program Studi:** Informatika
-- **Tahun Akademik:** <!-- TODO: Contoh: 2026/2027 -->
+
 
 ## Daftar Pertemuan (01–14)
 
